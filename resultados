@@ -1,0 +1,129 @@
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       1/10       3.7G       1.24      1.761      1.265         36        640: 100% ━━━━━━━━━━━━ 355/355 4.9it/s 1:12
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 1.3it/s 38.5s
+                   all       1620      15358      0.479      0.354      0.357      0.218
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       2/10      3.77G      1.186        1.1      1.206         26        640: 100% ━━━━━━━━━━━━ 355/355 6.9it/s 51.7s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 4.6it/s 11.0s
+                   all       1620      15358      0.512      0.377      0.384      0.229
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       3/10      3.78G      1.185      1.034       1.21         58        640: 100% ━━━━━━━━━━━━ 355/355 6.8it/s 52.1s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 4.9it/s 10.4s
+                   all       1620      15358      0.603      0.375      0.397      0.236
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       4/10      3.65G      1.163     0.9742      1.189         28        640: 100% ━━━━━━━━━━━━ 355/355 6.8it/s 51.9s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 4.8it/s 10.7s
+                   all       1620      15358      0.516      0.406      0.419      0.256
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       5/10      3.72G      1.126     0.8985      1.163         57        640: 100% ━━━━━━━━━━━━ 355/355 6.7it/s 52.9s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 4.6it/s 11.0s
+                   all       1620      15358      0.592      0.429      0.446      0.274
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       6/10      3.77G      1.089     0.8352      1.142         38        640: 100% ━━━━━━━━━━━━ 355/355 7.0it/s 50.6s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 5.3it/s 9.6s
+                   all       1620      15358      0.504      0.469      0.464       0.28
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       7/10      3.78G      1.058     0.7845      1.121         54        640: 100% ━━━━━━━━━━━━ 355/355 7.1it/s 50.4s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 5.3it/s 9.6s
+                   all       1620      15358      0.578       0.48       0.49      0.299
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       8/10      3.64G      1.024     0.7367      1.098         26        640: 100% ━━━━━━━━━━━━ 355/355 7.0it/s 50.4s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 5.2it/s 9.7s
+                   all       1620      15358      0.618      0.489      0.509      0.314
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       9/10      3.63G     0.9991     0.7018      1.083         24        640: 100% ━━━━━━━━━━━━ 355/355 7.0it/s 50.6s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 5.3it/s 9.6s
+                   all       1620      15358      0.621      0.497      0.523      0.325
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+      10/10       3.7G     0.9684     0.6635      1.066         50        640: 100% ━━━━━━━━━━━━ 355/355 7.0it/s 50.7s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 5.0it/s 10.1s
+                   all       1620      15358      0.643      0.508       0.53      0.332
+
+10 epochs completed in 0.189 hours.
+Optimizer stripped from C:\Users\julio\Downloads\proyecto-epp\runs\yolov8s_sh17\weights\last.pt, 22.5MB
+Optimizer stripped from C:\Users\julio\Downloads\proyecto-epp\runs\yolov8s_sh17\weights\best.pt, 22.5MB
+
+Validating C:\Users\julio\Downloads\proyecto-epp\runs\yolov8s_sh17\weights\best.pt...
+Ultralytics 8.4.220  Python-3.14.7 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 5060, 8124MiB)
+Model summary (fused): 72 layers, 11,132,163 parameters, 0 gradients, 28.5 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 3.7it/s 13.7s
+                   all       1620      15358      0.642      0.508       0.53      0.331
+                Person       1515       2734      0.837       0.89      0.903      0.723
+                  Head        987       1612      0.814      0.711      0.726       0.43
+                  Face         38         49      0.603      0.143      0.214     0.0868
+               Glasses       1155       1855      0.913      0.856      0.892      0.646
+     Face-mask-medical         23         24      0.318      0.176      0.168     0.0796
+            Face-guard         75        151      0.693      0.616      0.624      0.352
+                   Ear         64        149      0.523      0.059      0.109     0.0468
+              Earmuffs        455        923      0.448      0.287      0.303      0.156
+                 Hands        323        398      0.637      0.538      0.549      0.266
+                Gloves        254        529      0.576      0.478      0.496      0.299
+                  Foot         93        154      0.698      0.558      0.602      0.396
+                 Shoes       1284       3212      0.796      0.791      0.829      0.546
+           Safety-vest       1314       2427      0.886      0.882      0.901      0.676
+                 Tools         30         43      0.555      0.419      0.369      0.184
+                Helmet        320        956      0.662      0.547      0.572      0.326
+          Medical-suit         28         45      0.396      0.267      0.359      0.193
+           Safety-suit         45         97      0.563      0.425      0.395      0.228
+Speed: 0.2ms preprocess, 1.8ms inference, 0.0ms loss, 1.9ms postprocess per image
+Results saved to C:\Users\julio\Downloads\proyecto-epp\runs\yolov8s_sh17
+Ultralytics 8.4.220  Python-3.14.7 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 5060, 8124MiB)
+Model summary (fused): 72 layers, 11,132,163 parameters, 0 gradients, 28.5 GFLOPs
+WARNING val: Slow image access detected (ping: 0.2±0.1 ms, read: 8.2±3.3 MB/s, size: 64.3 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+val: Scanning C:\Users\julio\Downloads\proyecto-epp\sh17_640\labels... 810 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 810/810 480.6it/s 1.7s
+val: New cache created: C:\Users\julio\Downloads\proyecto-epp\sh17_640\labels.cache
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 51/51 1.6it/s 31.0s
+                   all        810       7195      0.658      0.514      0.543      0.338
+                Person        757       1271       0.84      0.905       0.92      0.731
+                  Head        476        730      0.834      0.767      0.778      0.455
+                  Face         22         34      0.564      0.118      0.183     0.0927
+               Glasses        541        846      0.914      0.877      0.911      0.661
+     Face-mask-medical         16         17      0.415      0.294       0.36      0.162
+            Face-guard         41         74      0.621      0.446      0.465      0.274
+                   Ear         30         70      0.545      0.129      0.221     0.0965
+              Earmuffs        238        474      0.493      0.281       0.29      0.139
+                 Hands        146        169      0.598      0.527      0.504      0.247
+                Gloves        141        272      0.627      0.574       0.57      0.369
+                  Foot         52        102       0.86       0.48      0.606       0.38
+                 Shoes        628       1512      0.795      0.807      0.838      0.557
+           Safety-vest        634       1087      0.873      0.905      0.913      0.689
+                 Tools         11         15      0.594      0.488      0.477      0.249
+                Helmet        162        444      0.639      0.556      0.578      0.334
+          Medical-suit         17         30      0.401      0.133      0.145     0.0854
+           Safety-suit         19         48      0.579      0.458      0.469      0.215
+Speed: 0.7ms preprocess, 3.2ms inference, 0.0ms loss, 1.6ms postprocess per image
+Results saved to C:\Users\julio\Downloads\proyecto-epp\runs\test_eval
+Precision: 0.6583881307807703
+Recall: 0.5143830244885493
+mAP50: 0.5427943439944055
+mAP50-95: 0.33753188659735434
+
+Por clase (precision, recall, mAP50, mAP50-95):
+Person               0.840  0.905  0.920  0.731
+Head                 0.834  0.767  0.778  0.455
+Face                 0.564  0.118  0.183  0.093
+Glasses              0.914  0.877  0.911  0.661
+Face-mask-medical    0.415  0.294  0.360  0.162
+Face-guard           0.621  0.446  0.465  0.274
+Ear                  0.545  0.129  0.221  0.096
+Earmuffs             0.493  0.281  0.290  0.139
+Hands                0.598  0.527  0.504  0.247
+Gloves               0.627  0.574  0.570  0.369
+Foot                 0.860  0.480  0.606  0.380
+Shoes                0.795  0.807  0.838  0.557
+Safety-vest          0.873  0.905  0.913  0.689
+Tools                0.594  0.488  0.477  0.249
+Helmet               0.639  0.556  0.578  0.334
+Medical-suit         0.401  0.133  0.145  0.085
+Safety-suit          0.579  0.458  0.469  0.215
+PS C:\Users\julio\Downloads\proyecto-epp> 
